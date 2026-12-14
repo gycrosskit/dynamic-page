@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-dynamic-page/dynamic-page/===
 .gitattributes[FC3T]: F:固定文本检出为 LF，令 AOCI 字节基线跨平台可比 | R:code:.gitignore | A:- | S:-
 .gitignore[FC3T]: F:排除 Gradle/Kotlin 缓存、构建目录和本机 MCP 配置 | R:code:.gitattributes | A:- | S:-
-AGENTS.md[SG6S]: F:规定模型通过当前 AOCI 合同建立完整认知，随受管源码维护索引 | R:code:.gitignore | A:aoci_rules,aoci_overview,aoci_maintain | S:完整交付确认及严格 Attestation 分别判断
+AGENTS.md[SG6T]: F:按查询、局部变更与全库审查区分取证范围，按 AOCI 运行合同维护动态页仓库索引 | R:code:.gitignore | A:aoci_rules,aoci_overview,aoci_maintain | S:局部取证不免除完整交付要求。交付、认知验证和治理对齐分别判定，已对齐时不重复写入
 CHANGELOG.md[SV3T]: F:按渠道区分 1.0.2 Maven 候选、已发布的 Git Pod 与历史版本 | R:code:README.md,code:GycDynamicPageNative.podspec | A:- | S:-
 GycDynamicPageNative.podspec[FV6T]: F:以 native 版本 Tag 分发 iOS Swift 薄接收端 | R:code:README.md,code:LICENSE | A:GycDynamicPageNative | S:iOS 14 起步；OpenKuiklyIOSRender 范围为 >=2.29.1 且 <3.0
 LICENSE[SS2M]: F:载明组件自有代码适用的 Apache 2.0 许可 | R:code:THIRD_PARTY_NOTICES.md | A:- | S:-
